@@ -1,0 +1,19 @@
+node_modules/
+.npm/
+package-lock.json
+
+# test output
+shots/
+screenshots/
+*-results.txt
+*-report.txt
+.playwright/
+test-results/
+
+# a Chrome profile must never be committed
+.chrome-profile/
+chrome-*/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "name": "qa-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright checks at five widths in two languages, with a WCAG AA contrast audit measured in the rendered DOM.",
+  "type": "module",
+  "scripts": {
+    "check": "node suite/qa-generic.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}
